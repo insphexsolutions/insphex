@@ -1,0 +1,1107 @@
+// Google Sans
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@media only screen and (min-width: 1200px) {
+  body {
+    background-color: #ffffff;
+    min-height: 100dvh;
+    padding: 12px;
+  }
+
+  .mainBox {
+    width: 100%;
+    min-height: calc(100dvh - 24px);
+    background-image: url("./assets/bgDesktop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0px 0px 8px 0px rgba(255, 255, 255, 1);
+    padding-left: 64px;
+    padding-right: 64px;
+    padding-bottom: 64px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    .notch {
+      width: max-content;
+      height: max-content;
+
+      .logo {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .content {
+      width: 100%;
+      height: max-content;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      gap: 16px;
+
+      .soon {
+        margin-top: 129px;
+        width: 72px;
+        height: auto;
+
+        .soonIcon {
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .title {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .heading {
+        font-size: 48px;
+        color: #2c2c2c;
+        margin: 0;
+        font-weight: 900;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .sub {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .email {
+        width: max-content;
+        height: max-content;
+        border-radius: 1000px;
+        background-color: #2c2c2c;
+        padding: 8px 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        box-shadow: 0px 32px 32px 0px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+
+        .icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 1000px;
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 20px;
+
+          .emailIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        .text {
+          font-size: 18px;
+          color: #ffffff;
+          margin: 0;
+          text-align: center;
+          font-family: "Google Sans Code", monospace;
+        }
+
+        .iconSecond {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: max-content;
+          margin-right: 20px;
+
+          .visitIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        &:hover {
+          box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.15);
+          transform: scale(1.03);
+        }
+      }
+
+      .threed {
+        max-width: 1440px;
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 128px;
+
+        .threedImage {
+          width: 96px;
+          height: auto;
+        }
+
+        .left {
+          transform: rotate(-80deg);
+        }
+
+        .right {
+          transform: rotate(80deg);
+        }
+      }
+    }
+
+    .socials {
+      width: max-content;
+      height: max-content;
+
+      ul {
+        width: max-content;
+        height: max-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        list-style-type: none;
+
+        li {
+          width: 48px;
+          height: 48px;
+          border-radius: 1000px;
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.1);
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition: all 0.3s ease;
+
+          .link {
+            text-decoration: none;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            .icon {
+              width: 20px;
+              height: auto;
+              opacity: 0.5;
+              transition: all 0.3s ease;
+            }
+          }
+
+          &:hover {
+            box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.1);
+            transform: scale(1.03);
+
+            .link {
+              .icon {
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199.98px) {
+  body {
+    background-color: #ffffff;
+    min-height: 100dvh;
+    padding: 12px;
+  }
+
+  .mainBox {
+    width: 100%;
+    min-height: calc(100dvh - 24px);
+    background-image: url("./assets/bgDesktop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0px 0px 8px 0px rgba(255, 255, 255, 1);
+    padding-left: 64px;
+    padding-right: 64px;
+    padding-bottom: 64px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    .notch {
+      width: max-content;
+      height: max-content;
+
+      .logo {
+        width: 400px;
+        height: auto;
+      }
+    }
+
+    .content {
+      width: 100%;
+      height: max-content;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      gap: 16px;
+
+      .soon {
+        width: 64px;
+        height: auto;
+
+        .soonIcon {
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .title {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .heading {
+        font-size: 48px;
+        color: #2c2c2c;
+        margin: 0;
+        font-weight: 900;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .sub {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .email {
+        width: max-content;
+        height: max-content;
+        border-radius: 1000px;
+        background-color: #2c2c2c;
+        padding: 8px 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        box-shadow: 0px 32px 32px 0px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+
+        .icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 1000px;
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 20px;
+
+          .emailIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        .text {
+          font-size: 18px;
+          color: #ffffff;
+          margin: 0;
+          text-align: center;
+          font-family: "Google Sans Code", monospace;
+        }
+
+        .iconSecond {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: max-content;
+          margin-right: 20px;
+
+          .visitIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        &:hover {
+          box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.15);
+          transform: scale(1.03);
+        }
+      }
+
+      .threed {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 32px;
+
+        .threedImage {
+          width: 96px;
+          height: auto;
+        }
+
+        .left {
+          transform: rotate(-80deg);
+        }
+
+        .right {
+          transform: rotate(80deg);
+        }
+      }
+    }
+
+    .socials {
+      width: max-content;
+      height: max-content;
+
+      ul {
+        width: max-content;
+        height: max-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        list-style-type: none;
+
+        li {
+          width: 48px;
+          height: 48px;
+          border-radius: 1000px;
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.1);
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition: all 0.3s ease;
+
+          .link {
+            text-decoration: none;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            .icon {
+              width: 20px;
+              height: auto;
+              opacity: 0.5;
+              transition: all 0.3s ease;
+            }
+          }
+
+          &:hover {
+            box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.1);
+            transform: scale(1.03);
+
+            .link {
+              .icon {
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991.98px) {
+  body {
+    background-color: #ffffff;
+    min-height: 100dvh;
+    padding: 12px;
+  }
+
+  .mainBox {
+    width: 100%;
+    min-height: calc(100dvh - 24px);
+    background-image: url("./assets/bgDesktop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0px 0px 8px 0px rgba(255, 255, 255, 1);
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-bottom: 64px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    .notch {
+      width: 50%;
+      height: max-content;
+
+      .logo {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .content {
+    margin-top: 64px;
+      width: 100%;
+      height: max-content;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      gap: 16px;
+
+      .soon {
+        width: 64px;
+        height: auto;
+
+        .soonIcon {
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .title {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .heading {
+        font-size: 48px;
+        color: #2c2c2c;
+        margin: 0;
+        font-weight: 900;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .sub {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .email {
+        width: max-content;
+        height: max-content;
+        border-radius: 1000px;
+        background-color: #2c2c2c;
+        padding: 8px 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        box-shadow: 0px 32px 32px 0px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+
+        .icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 1000px;
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 20px;
+
+          .emailIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        .text {
+          font-size: 18px;
+          color: #ffffff;
+          margin: 0;
+          text-align: center;
+          font-family: "Google Sans Code", monospace;
+        }
+
+        .iconSecond {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: max-content;
+          margin-right: 20px;
+
+          .visitIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        &:hover {
+          box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.15);
+          transform: scale(1.03);
+        }
+      }
+
+      .threed {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 32px;
+
+        .threedImage {
+          width: 96px;
+          height: auto;
+        }
+
+        .left {
+          transform: rotate(-80deg);
+        }
+
+        .right {
+          transform: rotate(80deg);
+        }
+      }
+    }
+
+    .socials {
+        margin: 48px;
+      width: max-content;
+      height: max-content;
+
+      ul {
+        width: max-content;
+        height: max-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        list-style-type: none;
+
+        li {
+          width: 48px;
+          height: 48px;
+          border-radius: 1000px;
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.1);
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition: all 0.3s ease;
+
+          .link {
+            text-decoration: none;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            .icon {
+              width: 20px;
+              height: auto;
+              opacity: 0.5;
+              transition: all 0.3s ease;
+            }
+          }
+
+          &:hover {
+            box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.1);
+            transform: scale(1.03);
+
+            .link {
+              .icon {
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (min-width: 576px) and (max-width: 767.98px) {
+  body {
+    background-color: #ffffff;
+    min-height: 100dvh;
+    padding: 12px;
+  }
+
+  .mainBox {
+    width: 100%;
+    min-height: calc(100dvh - 24px);
+    background-image: url("./assets/bgDesktop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0px 0px 8px 0px rgba(255, 255, 255, 1);
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-bottom: 64px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    .notch {
+      width: 70%;
+      height: max-content;
+
+      .logo {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .content {
+      margin-top: 64px;
+      width: 100%;
+      height: max-content;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      gap: 16px;
+
+      .soon {
+        width: 64px;
+        height: auto;
+
+        .soonIcon {
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .title {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .heading {
+        font-size: 48px;
+        color: #2c2c2c;
+        margin: 0;
+        font-weight: 900;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .sub {
+        font-size: 18px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .email {
+        width: max-content;
+        height: max-content;
+        border-radius: 1000px;
+        background-color: #2c2c2c;
+        padding: 8px 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        box-shadow: 0px 32px 32px 0px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+
+        .icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 1000px;
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 20px;
+
+          .emailIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        .text {
+          font-size: 18px;
+          color: #ffffff;
+          margin: 0;
+          text-align: center;
+          font-family: "Google Sans Code", monospace;
+        }
+
+        .iconSecond {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: max-content;
+          margin-right: 20px;
+
+          .visitIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        &:hover {
+          box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.15);
+          transform: scale(1.03);
+        }
+      }
+
+      .threed {
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0px 24px;
+
+        .threedImage {
+          width: 96px;
+          height: auto;
+        }
+
+        .left {
+          transform: rotate(-80deg);
+        }
+
+        .right {
+          transform: rotate(80deg);
+        }
+      }
+    }
+
+    .socials {
+        margin-top: 48px;
+      width: max-content;
+      height: max-content;
+
+      ul {
+        width: max-content;
+        height: max-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        list-style-type: none;
+
+        li {
+          width: 48px;
+          height: 48px;
+          border-radius: 1000px;
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.1);
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition: all 0.3s ease;
+
+          .link {
+            text-decoration: none;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            .icon {
+              width: 20px;
+              height: auto;
+              opacity: 0.5;
+              transition: all 0.3s ease;
+            }
+          }
+
+          &:hover {
+            box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.1);
+            transform: scale(1.03);
+
+            .link {
+              .icon {
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575.98px) {
+  body {
+    background-color: #ffffff;
+    min-height: 100dvh;
+    padding: 12px;
+  }
+
+  .mainBox {
+    width: 100%;
+    min-height: calc(100dvh - 24px);
+    background-image: url("./assets/bgDesktop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 24px;
+    box-shadow: 0px 0px 8px 0px rgba(255, 255, 255, 1);
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-bottom: 64px;
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    .notch {
+      width: 80%;
+      height: max-content;
+
+      .logo {
+        width: 100%;
+        height: auto;
+      }
+    }
+
+    .content {
+      margin-top: 64px;
+      width: 100%;
+      height: max-content;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: start;
+      gap: 16px;
+
+      .soon {
+        width: 48px;
+        height: auto;
+
+        .soonIcon {
+          width: 100%;
+          height: auto;
+        }
+      }
+
+      .title {
+        font-size: 16px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .heading {
+        font-size: 40px;
+        color: #2c2c2c;
+        margin: 0;
+        font-weight: 900;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .sub {
+        font-size: 16px;
+        color: #2c2c2c;
+        margin: 0;
+        text-align: center;
+        font-family: "Google Sans Code", monospace;
+      }
+
+      .email {
+        width: max-content;
+        height: max-content;
+        border-radius: 1000px;
+        background-color: #2c2c2c;
+        padding: 8px 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        cursor: pointer;
+        box-shadow: 0px 32px 32px 0px rgba(0, 0, 0, 0.15);
+        transition: all 0.3s ease;
+
+        .icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 1000px;
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-right: 20px;
+
+          .emailIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        .text {
+          font-size: 16px;
+          color: #ffffff;
+          margin: 0;
+          text-align: center;
+          font-family: "Google Sans Code", monospace;
+        }
+
+        .iconSecond {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 24px;
+          height: max-content;
+          margin-right: 20px;
+
+          .visitIcon {
+            width: 24px;
+            height: auto;
+          }
+        }
+
+        &:hover {
+          box-shadow: 0px 0px 8px 1px rgba(0, 0, 0, 0.15);
+          transform: scale(1.03);
+        }
+      }
+
+      .threed {
+        margin-top: 10px;
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .threedImage {
+          width: 40px;
+          height: auto;
+        }
+
+        .left {
+          transform: rotate(-80deg);
+        }
+
+        .right {
+          transform: rotate(80deg);
+        }
+      }
+    }
+
+    .socials {
+      margin-top: 48px;
+      width: 100%;
+      height: max-content;
+
+      ul {
+        width: 100%;
+        height: max-content;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        list-style-type: none;
+        flex-wrap: wrap;
+
+        li {
+          width: 48px;
+          height: 48px;
+          border-radius: 1000px;
+          box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.1);
+          background-color: #ffffff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          transition: all 0.3s ease;
+
+          .link {
+            text-decoration: none;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+
+            .icon {
+              width: 20px;
+              height: auto;
+              opacity: 0.5;
+              transition: all 0.3s ease;
+            }
+          }
+
+          &:hover {
+            box-shadow: 0px 0px 8px 4px rgba(0, 0, 0, 0.1);
+            transform: scale(1.03);
+
+            .link {
+              .icon {
+                opacity: 1;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

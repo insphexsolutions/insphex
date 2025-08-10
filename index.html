@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <title>Insphex | Coming Soon</title>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        function route() {
+          const path = window.location.pathname;
+
+          if (path === "/linkedin") {
+            window.location.href =
+              "https://www.linkedin.com/company/insphexsolutions";
+          }
+
+          if (path === "/instagram") {
+            window.location.href =
+              "https://instagram.com/insphexsolutions";
+          }
+        }
+
+        route();
+      });
+    </script>
+  </head>
+  <body>
+    <main class="mainBox">
+      <section class="notch" aria-label="Company Logo">
+        <img
+          src="./assets/notch.png"
+          alt="Insphex Logo"
+          class="logo"
+          loading="eager"
+          draggable="false"
+        />
+      </section>
+
+      <section class="content" aria-labelledby="cooking-heading">
+        <figure class="soon" aria-label="Coming Soon Illustration">
+          <img
+            src="./assets/thumbs.png"
+            alt="Coming Soon Icon"
+            class="soonIcon"
+            loading="lazy"
+            draggable="false"
+          />
+        </figure>
+
+        <p class="title">We are still</p>
+        <h1 id="cooking-heading" class="heading">Cooking Our Website.</h1>
+        <p class="sub">Coming Soon</p>
+
+        <section
+          class="email"
+          aria-label="Contact Information"
+          style="margin-top: 24px"
+        >
+          <div class="icon">
+            <img
+              src="./assets/icons/mail.svg"
+              alt="Email Icon"
+              class="emailIcon"
+              loading="lazy"
+              draggable="false"
+            />
+          </div>
+          <p class="text">Contact Us</p>
+          <div class="iconSecond">
+            <img
+              src="./assets/icons/arrow.svg"
+              alt="Visit Arrow Icon"
+              class="visitIcon"
+              loading="lazy"
+              draggable="false"
+            />
+          </div>
+        </section>
+
+        <section class="threed" aria-label="3D objects">
+          <img
+            src="./assets/leftImage.png"
+            alt="Spherical 3D object"
+            class="threedImage left"
+            loading="lazy"
+            draggable="false"
+          />
+
+          <img
+            src="./assets/rightImage.png"
+            alt="Twisty 3D object"
+            class="threedImage right"
+            loading="lazy"
+            draggable="false"
+          />
+        </section>
+      </section>
+
+      <nav class="socials" aria-label="Social Media Links">
+        <ul>
+          <li>
+            <a
+              href="/linkedin"
+              class="link"
+              aria-label="LinkedIn Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/linkedin.svg"
+                alt="LinkedIn Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="/instagram"
+              class="link"
+              aria-label="Instagram Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/instagram.svg"
+                alt="Instagram Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="/threads"
+              class="link"
+              aria-label="Threads Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/threads.svg"
+                alt="Threads Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="/x"
+              class="link"
+              aria-label="X Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/x.svg"
+                alt="X (Twitter) Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="/tiktok"
+              class="link"
+              aria-label="TikTok Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/tiktok.svg"
+                alt="TikTok Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="/youtube"
+              class="link"
+              aria-label="YouTube Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/youtube.svg"
+                alt="YouTube Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+          <li>
+            <a
+              href="/facebook"
+              class="link"
+              aria-label="Facebook Insphex"
+              rel="noopener"
+            >
+              <img
+                src="./assets/icons/socials/facebook.svg"
+                alt="Facebook Icon"
+                class="icon"
+                draggable="false"
+                loading="lazy"
+              />
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </main>
+
+    <script>
+      document.querySelector(".email").addEventListener("click", function () {
+        const subject = encodeURIComponent("Your subject here!");
+        const body = encodeURIComponent("You message to us here!");
+        window.location.href = `mailto:team@insphex.com?subject=${subject}&body=${body}`;
+      });
+    </script>
+
+    <!-- <script src="./router.js"></script> -->
+  </body>
+</html>
